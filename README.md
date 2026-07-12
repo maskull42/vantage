@@ -39,7 +39,8 @@ ever leaving your menu bar and without sending a single byte anywhere.
 - **Tidy by default.** Sessions idle over 24 h tuck under "Older sessions"; the popover stays
   compact and fast.
 - **Private by design.** Zero network calls, zero telemetry, zero third-party SDKs. Vantage only
-  ever reads your local `~/.claude` data. Signed with a Developer ID and **notarized by Apple**.
+  ever reads your local `~/.claude` data. **Vantage 1.0.0 is an unsigned, non-notarized preview.**
+  A Developer ID-signed, notarized release is planned next.
 
 ## Settings
 
@@ -58,13 +59,14 @@ support link — all from a single pane.
 
 ## Install
 
-1. Download the latest **`Vantage.dmg`** from the [Releases](../../releases) page.
+1. Download **`Vantage-1.0.0-arm64.dmg`** and its checksum from the
+   [Releases](../../releases) page.
 2. Open it and drag **Vantage** to your **Applications** folder.
-3. Launch it — two colored dots appear in your menu bar. Click them for the full popover.
+3. On first launch, Control-click **Vantage**, choose **Open**, then choose **Open** again to
+   acknowledge Gatekeeper's warning. Two colored dots then appear in your menu bar.
 
-It's notarized, so it opens with no Gatekeeper warning.
-
-> **Coming soon:** the first signed, notarized release. ⭐ this repo to be notified.
+> **Unsigned preview:** v1.0.0 is not Developer ID-signed or notarized by Apple. Download it only
+> from this repository's Releases page. A Developer ID-signed, notarized release is planned next.
 
 ## How it works
 
